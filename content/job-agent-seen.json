@@ -72,6 +72,19 @@
     "fitScore": 7,
     "fitRationale": "Technical Solutions Consultant (Pre-Sales) at Candid Health, a revenue-cycle-management healthcare technology company, closely matches his demo/discovery/value-analysis Solutions Consultant track record and sits in an adjacent regulated-healthcare domain, though it's RCM/billing rather than his core GMP/biopharma R&D specialty."
   },
+  "ashby:7d6d4e82-2b5f-4501-aeb4-e208e76a9ffd": {
+    "id": "7d6d4e82-2b5f-4501-aeb4-e208e76a9ffd",
+    "source": "ashby",
+    "company": "Notion",
+    "title": "Manager, Mid-Market Solutions Consultants",
+    "keywordFamily": "Solutions Consultant",
+    "absoluteUrl": "https://jobs.ashbyhq.com/notion/7d6d4e82-2b5f-4501-aeb4-e208e76a9ffd",
+    "firstSeen": "2026-12-01T03:28:39.677Z",
+    "status": "pending",
+    "location": "New York, New York",
+    "compensationRange": null,
+    "postedAt": "2026-11-30T20:05:18.045+00:00"
+  },
   "ashby:8a79546b-7530-43e0-8ecf-af2c63ecab77": {
     "id": "8a79546b-7530-43e0-8ecf-af2c63ecab77",
     "source": "ashby",
@@ -171,6 +184,19 @@
     "fitScore": 3,
     "fitRationale": "Customer Success Manager for OpenAI's Ads Solutions team requires 5-10+ years of digital-advertising/adtech account management - a domain (advertising) with no biopharma or regulated-industry adjacency, though the SQL/data-querying and trusted-advisor elements are familiar territory."
   },
+  "ashby:81706c75-51b2-462b-ac20-910e9c322d44": {
+    "id": "81706c75-51b2-462b-ac20-910e9c322d44",
+    "source": "ashby",
+    "company": "Notion",
+    "title": "Solutions Consultant Manager, Commercial",
+    "keywordFamily": "Solutions Consultant",
+    "absoluteUrl": "https://jobs.ashbyhq.com/notion/81706c75-51b2-462b-ac20-910e9c322d44",
+    "firstSeen": "2026-12-01T03:28:39.677Z",
+    "status": "pending",
+    "location": "New York, New York",
+    "compensationRange": null,
+    "postedAt": "2026-11-30T14:22:08.484+00:00"
+  },
   "ashby:a1e9f265-7a8d-4acd-9503-3c36b6f7008b": {
     "id": "a1e9f265-7a8d-4acd-9503-3c36b6f7008b",
     "source": "ashby",
@@ -198,6 +224,19 @@
     "location": "US - Remote",
     "compensationRange": "$176K - $234K",
     "postedAt": "2026-09-30T01:34:27.418+00:00"
+  },
+  "ashby:c2492e50-496c-41b1-8b41-77100f826c26": {
+    "id": "c2492e50-496c-41b1-8b41-77100f826c26",
+    "source": "ashby",
+    "company": "Notion",
+    "title": "Manager, Commercial Solutions Consultants",
+    "keywordFamily": "Solutions Consultant",
+    "absoluteUrl": "https://jobs.ashbyhq.com/notion/c2492e50-496c-41b1-8b41-77100f826c26",
+    "firstSeen": "2026-12-01T03:28:39.677Z",
+    "status": "pending",
+    "location": "San Francisco, California",
+    "compensationRange": null,
+    "postedAt": "2026-11-30T19:57:18.878+00:00"
   },
   "ashby:cc15b36b-023e-4748-928a-625dbf2c497b": {
     "id": "cc15b36b-023e-4748-928a-625dbf2c497b",
@@ -1962,7 +2001,7 @@
     "keywordFamily": "Solutions Architect",
     "absoluteUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8396674002",
     "firstSeen": "2026-08-18T07:54:51.469Z",
-    "status": "scored",
+    "status": "expired",
     "fitScore": 3,
     "fitRationale": "This is a second-line people-management role (hiring, coaching, and retaining a distributed SA team) rather than an individual-contributor solutions consulting role, and Winston has led scientific/implementation teams but never managed a technical presales organization. The domain is DevSecOps — SDLC, CI/CD, cloud adoption patterns — with zero life sciences or regulated-industry overlap, and none of his tooling (SQL, Benchling, Veeva, MES/DeltaV, SAP) maps to GitLab's stack. The only real overlap is enterprise technical discovery, demos/POCs, cross-functional work with Product/Engineering, and territory partnership with sales, which is genuine but not enough to offset the management and domain gaps.",
     "location": "Remote, US",
@@ -2552,7 +2591,7 @@
     "keywordFamily": "Solutions Architect",
     "absoluteUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569640002",
     "firstSeen": "2026-08-18T07:45:03.218Z",
-    "status": "scored",
+    "status": "expired",
     "fitScore": 4,
     "fitRationale": "The role family is a genuine pre-sales Solutions Architect fit (technical leadership alongside sales, POCs, architecture guidance), which matches Winston's Benchling SC experience, and Python/SQL/GCP appear in his toolkit. However, the depth required in distributed data systems (Spark, Hadoop, Kafka) or ML frameworks (pytorch, scikit-learn) far exceeds his background, and the Digital Native Business segment is explicitly non-regulated tech startups - zero biopharma/life-sciences domain leverage, which is his core differentiator. Seniority (5+ years, named accounts) aligns, but he would be competing against data engineers turned SAs.",
     "location": "Nevada; Remote - California; Remote - Colorado; Remote - Oregon; Remote - Washington",
@@ -3489,7 +3528,7 @@
     "keywordFamily": "Solutions Architect",
     "absoluteUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8762360002",
     "firstSeen": "2026-09-04T16:42:07.381Z",
-    "status": "pending",
+    "status": "expired",
     "location": "United States",
     "compensationRange": null,
     "postedAt": "2026-09-03T20:50:07-04:00"
@@ -3840,7 +3879,7 @@
     "keywordFamily": "Solutions Architect",
     "absoluteUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8880391002",
     "firstSeen": "2026-10-19T18:57:15.724Z",
-    "status": "pending",
+    "status": "expired",
     "location": "United States",
     "compensationRange": null,
     "postedAt": "2026-10-19T10:34:25-04:00"
@@ -4204,7 +4243,7 @@
     "keywordFamily": "Solutions Architect",
     "absoluteUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8920872002",
     "firstSeen": "2026-11-17T21:28:41.120Z",
-    "status": "pending",
+    "status": "expired",
     "location": "Massachusetts; New Jersey; New York",
     "compensationRange": null,
     "postedAt": "2026-11-17T14:07:16-05:00"
@@ -4256,7 +4295,7 @@
     "keywordFamily": "Solutions Architect",
     "absoluteUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8929038002",
     "firstSeen": "2026-11-03T19:56:00.388Z",
-    "status": "pending",
+    "status": "expired",
     "location": "Denver, Colorado",
     "compensationRange": null,
     "postedAt": "2026-11-03T14:39:59-05:00"
