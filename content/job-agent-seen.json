@@ -184,6 +184,19 @@
     "fitScore": 3,
     "fitRationale": "Customer Success Manager for OpenAI's Ads Solutions team requires 5-10+ years of digital-advertising/adtech account management - a domain (advertising) with no biopharma or regulated-industry adjacency, though the SQL/data-querying and trusted-advisor elements are familiar territory."
   },
+  "ashby:3173dcda-294d-4174-a740-fd3a19f83e1f": {
+    "id": "3173dcda-294d-4174-a740-fd3a19f83e1f",
+    "source": "ashby",
+    "company": "Notion",
+    "title": "Manager, Mid-Market Solutions Consultants",
+    "keywordFamily": "Solutions Consultant",
+    "absoluteUrl": "https://jobs.ashbyhq.com/notion/3173dcda-294d-4174-a740-fd3a19f83e1f",
+    "firstSeen": "2026-12-02T11:31:45.657Z",
+    "status": "pending",
+    "location": "San Francisco, California",
+    "compensationRange": null,
+    "postedAt": "2026-12-01T19:02:16.442+00:00"
+  },
   "ashby:81706c75-51b2-462b-ac20-910e9c322d44": {
     "id": "81706c75-51b2-462b-ac20-910e9c322d44",
     "source": "ashby",
@@ -1173,7 +1186,7 @@
     "keywordFamily": "Sales Engineer",
     "absoluteUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5202099007",
     "firstSeen": "2026-08-18T07:31:43.077Z",
-    "status": "scored",
+    "status": "expired",
     "fitScore": 3,
     "fitRationale": "The role family matches well on paper - technical presentations, requirement gathering, POC/evaluation ownership are exactly Winston's Benchling presales motion - but the hard requirement is a proven cybersecurity and networking background (TCP/IP, DNS, routing, VPN, firewalls, CISSP/CCNP-type certs), which shares essentially nothing with his SQL/Python/Benchling/Veeva/GMP toolkit. There is zero life sciences or regulated-industry relevance; Zscaler sells cloud security horizontally and the posting places no value on biopharma domain depth. Seniority (5+ years SE) is a fine match, but the technical stack gap makes this a weak realistic fit.",
     "location": "Remote - Arizona, USA; Remote - Colorado, USA",
@@ -1663,6 +1676,19 @@
     "location": "Remote - Texas, USA",
     "compensationRange": null,
     "postedAt": "2026-11-20T07:41:49-05:00"
+  },
+  "greenhouse:5308657007": {
+    "id": 5308657007,
+    "source": "greenhouse",
+    "company": "Zscaler",
+    "title": "Commercial Sales Engineer - South",
+    "keywordFamily": "Sales Engineer",
+    "absoluteUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5308657007",
+    "firstSeen": "2026-12-02T11:31:45.657Z",
+    "status": "pending",
+    "location": "Remote - Alabama, USA; Remote - Florida, USA; Remote - Georgia, USA; Remote - North Carolina, USA; Remote - South Carolina, USA",
+    "compensationRange": null,
+    "postedAt": "2026-12-01T13:45:34-05:00"
   },
   "greenhouse:5783377004": {
     "id": 5783377004,
@@ -2765,7 +2791,7 @@
     "keywordFamily": "Solutions Architect",
     "absoluteUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8615016002",
     "firstSeen": "2026-10-07T19:10:50.473Z",
-    "status": "pending",
+    "status": "expired",
     "location": "Central - United States; Northeast - United States; Remote - New York; Southeast - United States",
     "compensationRange": null,
     "postedAt": "2026-10-06T16:02:40-04:00"
@@ -3164,7 +3190,7 @@
     "keywordFamily": "Solutions Architect",
     "absoluteUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8735545002",
     "firstSeen": "2026-10-07T19:10:50.473Z",
-    "status": "pending",
+    "status": "expired",
     "location": "Atlanta, Georgia; Remote - Colorado; Remote - Texas",
     "compensationRange": null,
     "postedAt": "2026-10-06T15:33:30-04:00"
@@ -3762,7 +3788,7 @@
     "keywordFamily": "Solutions Architect",
     "absoluteUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8821959002",
     "firstSeen": "2026-10-01T18:40:06.264Z",
-    "status": "pending",
+    "status": "expired",
     "location": "Illinois; Massachusetts; New York; Texas; Washington, D.C.",
     "compensationRange": null,
     "postedAt": "2026-09-30T16:36:13-04:00"
@@ -4273,6 +4299,19 @@
     "location": "Central - United States; Northeast - United States; Southeast - United States",
     "compensationRange": null,
     "postedAt": "2026-11-13T15:24:25-05:00"
+  },
+  "greenhouse:8927839002": {
+    "id": 8927839002,
+    "source": "greenhouse",
+    "company": "Databricks",
+    "title": "Sr. Solutions Architect",
+    "keywordFamily": "Solutions Architect",
+    "absoluteUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927839002",
+    "firstSeen": "2026-12-02T11:31:45.657Z",
+    "status": "pending",
+    "location": "United States",
+    "compensationRange": null,
+    "postedAt": "2026-12-01T13:08:25-05:00"
   },
   "greenhouse:8928995002": {
     "id": 8928995002,
