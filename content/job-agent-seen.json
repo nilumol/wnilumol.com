@@ -1685,7 +1685,7 @@
     "keywordFamily": "Sales Engineer",
     "absoluteUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5308657007",
     "firstSeen": "2026-12-02T11:31:45.657Z",
-    "status": "pending",
+    "status": "expired",
     "location": "Remote - Alabama, USA; Remote - Florida, USA; Remote - Georgia, USA; Remote - North Carolina, USA; Remote - South Carolina, USA",
     "compensationRange": null,
     "postedAt": "2026-12-01T13:45:34-05:00"
@@ -4391,6 +4391,19 @@
     "compensationRange": null,
     "postedAt": "2026-11-18T11:06:02-05:00"
   },
+  "greenhouse:8943104002": {
+    "id": 8943104002,
+    "source": "greenhouse",
+    "company": "GitLab",
+    "title": "Solutions Architect",
+    "keywordFamily": "Solutions Architect",
+    "absoluteUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8943104002",
+    "firstSeen": "2026-12-03T15:32:30.008Z",
+    "status": "pending",
+    "location": "Remote",
+    "compensationRange": null,
+    "postedAt": "2026-12-02T14:47:51-05:00"
+  },
   "greenhouse:8948988002": {
     "id": 8948988002,
     "source": "greenhouse",
@@ -4481,6 +4494,58 @@
     "location": "Remote",
     "compensationRange": null,
     "postedAt": "2026-11-23T18:33:55-05:00"
+  },
+  "greenhouse:8968791002": {
+    "id": 8968791002,
+    "source": "greenhouse",
+    "company": "Brex",
+    "title": "Solutions Consultant, Banking",
+    "keywordFamily": "Solutions Consultant",
+    "absoluteUrl": "https://www.brex.com/careers/8968791002?gh_jid=8968791002",
+    "firstSeen": "2026-12-03T15:32:30.008Z",
+    "status": "pending",
+    "location": "New York, New York, United States",
+    "compensationRange": null,
+    "postedAt": "2026-12-02T11:06:30-05:00"
+  },
+  "greenhouse:8968796002": {
+    "id": 8968796002,
+    "source": "greenhouse",
+    "company": "Brex",
+    "title": "Solutions Consultant, Banking",
+    "keywordFamily": "Solutions Consultant",
+    "absoluteUrl": "https://www.brex.com/careers/8968796002?gh_jid=8968796002",
+    "firstSeen": "2026-12-03T15:32:30.008Z",
+    "status": "pending",
+    "location": "San Francisco, California, United States",
+    "compensationRange": null,
+    "postedAt": "2026-12-02T11:07:37-05:00"
+  },
+  "greenhouse:8968805002": {
+    "id": 8968805002,
+    "source": "greenhouse",
+    "company": "Brex",
+    "title": "Solutions Consultant, Banking",
+    "keywordFamily": "Solutions Consultant",
+    "absoluteUrl": "https://www.brex.com/careers/8968805002?gh_jid=8968805002",
+    "firstSeen": "2026-12-03T15:32:30.008Z",
+    "status": "pending",
+    "location": "Seattle, Washington, United States",
+    "compensationRange": null,
+    "postedAt": "2026-12-02T11:10:53-05:00"
+  },
+  "greenhouse:8968820002": {
+    "id": 8968820002,
+    "source": "greenhouse",
+    "company": "Brex",
+    "title": "Solutions Consultant, Banking",
+    "keywordFamily": "Solutions Consultant",
+    "absoluteUrl": "https://www.brex.com/careers/8968820002?gh_jid=8968820002",
+    "firstSeen": "2026-12-03T15:32:30.008Z",
+    "status": "pending",
+    "location": "Salt Lake City, Utah, United States",
+    "compensationRange": null,
+    "postedAt": "2026-12-02T11:12:35-05:00"
   },
   "lever:5ff3db43-cc72-40b1-a618-7d90aecfe12c": {
     "id": "5ff3db43-cc72-40b1-a618-7d90aecfe12c",
