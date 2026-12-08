@@ -526,6 +526,19 @@
     "compensationRange": null,
     "postedAt": "2026-11-25T18:08:49-05:00"
   },
+  "greenhouse:8448412": {
+    "id": 8448412,
+    "source": "greenhouse",
+    "company": "Cloudflare",
+    "title": "Senior Manager, Solutions Architecture",
+    "keywordFamily": "Solutions Architect",
+    "absoluteUrl": "https://boards.greenhouse.io/cloudflare/jobs/8448412?gh_jid=8448412",
+    "firstSeen": "2026-12-08T02:44:53.285Z",
+    "status": "pending",
+    "location": "Hybrid",
+    "compensationRange": null,
+    "postedAt": "2026-12-07T15:02:48-05:00"
+  },
   "greenhouse:4693446006": {
     "id": 4693446006,
     "source": "greenhouse",
@@ -3944,7 +3957,7 @@
     "keywordFamily": "Solutions Architect",
     "absoluteUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8886426002",
     "firstSeen": "2026-10-16T17:09:03.386Z",
-    "status": "pending",
+    "status": "expired",
     "location": "Remote, United States",
     "compensationRange": null,
     "postedAt": "2026-10-16T11:58:55-04:00"
@@ -4347,7 +4360,7 @@
     "keywordFamily": "Customer Success Manager",
     "absoluteUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8929477002",
     "firstSeen": "2026-11-04T20:13:21.623Z",
-    "status": "pending",
+    "status": "expired",
     "location": "Remote, United States",
     "compensationRange": null,
     "postedAt": "2026-11-04T11:24:30-05:00"
@@ -4508,6 +4521,45 @@
     "compensationRange": null,
     "postedAt": "2026-11-23T18:33:55-05:00"
   },
+  "greenhouse:8963126002": {
+    "id": 8963126002,
+    "source": "greenhouse",
+    "company": "Brex",
+    "title": "Mid-Market Customer Success Manager",
+    "keywordFamily": "Customer Success Manager",
+    "absoluteUrl": "https://www.brex.com/careers/8963126002?gh_jid=8963126002",
+    "firstSeen": "2026-12-08T02:44:53.285Z",
+    "status": "pending",
+    "location": "San Francisco, California, United States",
+    "compensationRange": null,
+    "postedAt": "2026-12-07T11:20:53-05:00"
+  },
+  "greenhouse:8963127002": {
+    "id": 8963127002,
+    "source": "greenhouse",
+    "company": "Brex",
+    "title": "Mid-Market Customer Success Manager",
+    "keywordFamily": "Customer Success Manager",
+    "absoluteUrl": "https://www.brex.com/careers/8963127002?gh_jid=8963127002",
+    "firstSeen": "2026-12-08T02:44:53.285Z",
+    "status": "pending",
+    "location": "New York, New York, United States",
+    "compensationRange": null,
+    "postedAt": "2026-12-07T11:21:31-05:00"
+  },
+  "greenhouse:8963128002": {
+    "id": 8963128002,
+    "source": "greenhouse",
+    "company": "Brex",
+    "title": "Mid-Market Customer Success Manager",
+    "keywordFamily": "Customer Success Manager",
+    "absoluteUrl": "https://www.brex.com/careers/8963128002?gh_jid=8963128002",
+    "firstSeen": "2026-12-08T02:44:53.285Z",
+    "status": "pending",
+    "location": "Seattle, Washington, United States",
+    "compensationRange": null,
+    "postedAt": "2026-12-07T11:22:20-05:00"
+  },
   "greenhouse:8967979002": {
     "id": 8967979002,
     "source": "greenhouse",
@@ -4624,6 +4676,45 @@
     "location": "Seattle, Washington, United States",
     "compensationRange": null,
     "postedAt": "2026-12-03T15:21:41-05:00"
+  },
+  "greenhouse:8974935002": {
+    "id": 8974935002,
+    "source": "greenhouse",
+    "company": "Brex",
+    "title": "Senior Solutions Consultant",
+    "keywordFamily": "Solutions Consultant",
+    "absoluteUrl": "https://www.brex.com/careers/8974935002?gh_jid=8974935002",
+    "firstSeen": "2026-12-08T02:44:53.285Z",
+    "status": "pending",
+    "location": "San Francisco, California, United States",
+    "compensationRange": null,
+    "postedAt": "2026-12-07T15:42:05-05:00"
+  },
+  "greenhouse:8974944002": {
+    "id": 8974944002,
+    "source": "greenhouse",
+    "company": "Brex",
+    "title": "Senior Solutions Consultant",
+    "keywordFamily": "Solutions Consultant",
+    "absoluteUrl": "https://www.brex.com/careers/8974944002?gh_jid=8974944002",
+    "firstSeen": "2026-12-08T02:44:53.285Z",
+    "status": "pending",
+    "location": "New York, New York, United States",
+    "compensationRange": null,
+    "postedAt": "2026-12-07T15:44:30-05:00"
+  },
+  "greenhouse:8974948002": {
+    "id": 8974948002,
+    "source": "greenhouse",
+    "company": "Brex",
+    "title": "Senior Solutions Consultant",
+    "keywordFamily": "Solutions Consultant",
+    "absoluteUrl": "https://www.brex.com/careers/8974948002?gh_jid=8974948002",
+    "firstSeen": "2026-12-08T02:44:53.285Z",
+    "status": "pending",
+    "location": "Seattle, Washington, United States",
+    "compensationRange": null,
+    "postedAt": "2026-12-07T15:45:32-05:00"
   },
   "lever:5ff3db43-cc72-40b1-a618-7d90aecfe12c": {
     "id": "5ff3db43-cc72-40b1-a618-7d90aecfe12c",
