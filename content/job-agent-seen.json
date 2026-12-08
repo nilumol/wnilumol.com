@@ -3333,7 +3333,7 @@
     "keywordFamily": "Solutions Architect",
     "absoluteUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8739519002",
     "firstSeen": "2026-08-27T22:44:08.740Z",
-    "status": "pending",
+    "status": "expired",
     "location": "Maryland; Remote - Virginia; Remote - Washington D.C.",
     "compensationRange": null,
     "postedAt": "2026-08-26T15:49:58-04:00"
@@ -4230,7 +4230,7 @@
     "keywordFamily": "Solutions Architect",
     "absoluteUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8907130002",
     "firstSeen": "2026-10-23T17:40:03.082Z",
-    "status": "pending",
+    "status": "expired",
     "location": "Remote, United States",
     "compensationRange": null,
     "postedAt": "2026-10-22T15:14:02-04:00"
@@ -4624,6 +4624,19 @@
     "location": "Salt Lake City, Utah, United States",
     "compensationRange": null,
     "postedAt": "2026-12-02T11:12:35-05:00"
+  },
+  "greenhouse:8969148002": {
+    "id": 8969148002,
+    "source": "greenhouse",
+    "company": "Databricks",
+    "title": "Solutions Architect - Public Sector (SLED)",
+    "keywordFamily": "Solutions Architect",
+    "absoluteUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969148002",
+    "firstSeen": "2026-12-08T23:53:05.585Z",
+    "status": "pending",
+    "location": "Austin, Texas; Philadelphia, Pennsylvania",
+    "compensationRange": null,
+    "postedAt": "2026-12-08T14:43:27-05:00"
   },
   "greenhouse:8970734002": {
     "id": 8970734002,
