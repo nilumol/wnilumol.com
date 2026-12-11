@@ -1477,7 +1477,7 @@
     "keywordFamily": "Sales Engineer",
     "absoluteUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5250686007",
     "firstSeen": "2026-10-06T18:44:38.007Z",
-    "status": "pending",
+    "status": "expired",
     "location": "Remote - Maryland, USA; Remote - Virginia, USA",
     "compensationRange": null,
     "postedAt": "2026-10-06T12:05:46-04:00"
@@ -3221,6 +3221,19 @@
     "compensationRange": null,
     "postedAt": "2026-09-14T23:51:07-04:00"
   },
+  "greenhouse:8717334002": {
+    "id": 8717334002,
+    "source": "greenhouse",
+    "company": "Databricks",
+    "title": "Solutions Architect - Digital Native ",
+    "keywordFamily": "Solutions Architect",
+    "absoluteUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8717334002",
+    "firstSeen": "2026-12-11T06:20:40.862Z",
+    "status": "pending",
+    "location": "Northeast - United States",
+    "compensationRange": null,
+    "postedAt": "2026-12-10T13:31:06-05:00"
+  },
   "greenhouse:8735545002": {
     "id": 8735545002,
     "source": "greenhouse",
@@ -4767,6 +4780,19 @@
     "location": "Remote",
     "compensationRange": null,
     "postedAt": "2026-12-09T20:42:45-05:00"
+  },
+  "greenhouse:8980159002": {
+    "id": 8980159002,
+    "source": "greenhouse",
+    "company": "GitLab",
+    "title": "Senior Solutions Architect (South Korea)",
+    "keywordFamily": "Solutions Architect",
+    "absoluteUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8980159002",
+    "firstSeen": "2026-12-11T06:20:40.862Z",
+    "status": "pending",
+    "location": "Remote",
+    "compensationRange": null,
+    "postedAt": "2026-12-10T20:39:06-05:00"
   },
   "lever:5ff3db43-cc72-40b1-a618-7d90aecfe12c": {
     "id": "5ff3db43-cc72-40b1-a618-7d90aecfe12c",
