@@ -539,6 +539,19 @@
     "compensationRange": null,
     "postedAt": "2026-12-07T15:02:48-05:00"
   },
+  "greenhouse:8485412": {
+    "id": 8485412,
+    "source": "greenhouse",
+    "company": "Cloudflare",
+    "title": "Senior Solutions Architect, Cloudflare Developer Platform ",
+    "keywordFamily": "Solutions Architect",
+    "absoluteUrl": "https://boards.greenhouse.io/cloudflare/jobs/8485412?gh_jid=8485412",
+    "firstSeen": "2026-12-15T10:30:21.755Z",
+    "status": "pending",
+    "location": "Hybrid",
+    "compensationRange": null,
+    "postedAt": "2026-12-14T12:13:31-05:00"
+  },
   "greenhouse:4693446006": {
     "id": 4693446006,
     "source": "greenhouse",
@@ -2787,7 +2800,7 @@
     "keywordFamily": "Solutions Architect",
     "absoluteUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8605160002",
     "firstSeen": "2026-08-18T07:43:24.878Z",
-    "status": "scored",
+    "status": "expired",
     "fitScore": 6,
     "fitRationale": "Strong role-family match: enterprise pre-sales technical lead, value selling, executive relationships, $1M+ ARR global accounts, and mentoring - all things Winston did as a Strategic Enterprise SC at Benchling. The gaps are domain and technical depth: this patch is High Tech and Manufacturing rather than life sciences, and the posting expects real fluency in big data/ML platforms plus production programming (Python/R/Scala/Java) and ideally Databricks certification, which goes beyond his SQL-driven demo and Python/R scripting background. His GMP manufacturing and MES/DeltaV experience gives partial adjacency to the manufacturing accounts, but he'd be competing against candidates with data-platform architecture depth.",
     "location": "Arizona; California; Utah",
@@ -4074,7 +4087,7 @@
     "keywordFamily": "Solutions Architect",
     "absoluteUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8893728002",
     "firstSeen": "2026-10-30T18:22:37.963Z",
-    "status": "pending",
+    "status": "expired",
     "location": "Chicago, Illinois; Florida; Northeast - United States; Remote - Georgia; Remote - Massachusetts; Remote - New York; Southeast - United States; Tennessee",
     "compensationRange": null,
     "postedAt": "2026-10-29T15:42:42-04:00"
@@ -4767,6 +4780,19 @@
     "location": "Seattle, Washington, United States",
     "compensationRange": null,
     "postedAt": "2026-12-07T15:45:32-05:00"
+  },
+  "greenhouse:8977490002": {
+    "id": 8977490002,
+    "source": "greenhouse",
+    "company": "GitLab",
+    "title": "Senior Solutions Architect (Japan)",
+    "keywordFamily": "Solutions Architect",
+    "absoluteUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8977490002",
+    "firstSeen": "2026-12-15T10:30:21.755Z",
+    "status": "pending",
+    "location": "Remote",
+    "compensationRange": null,
+    "postedAt": "2026-12-15T01:46:06-05:00"
   },
   "greenhouse:8977518002": {
     "id": 8977518002,
