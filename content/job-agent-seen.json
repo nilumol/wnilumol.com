@@ -1451,7 +1451,7 @@
     "keywordFamily": "Sales Engineer",
     "absoluteUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5240511007",
     "firstSeen": "2026-09-23T17:39:43.174Z",
-    "status": "pending",
+    "status": "expired",
     "location": "Remote - USA",
     "compensationRange": null,
     "postedAt": "2026-09-22T23:18:02-04:00"
@@ -1724,10 +1724,36 @@
     "keywordFamily": "Sales Engineer",
     "absoluteUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5320740007",
     "firstSeen": "2026-12-10T03:53:05.970Z",
-    "status": "pending",
+    "status": "expired",
     "location": "Remote - USA",
     "compensationRange": null,
     "postedAt": "2026-12-08T21:51:45-05:00"
+  },
+  "greenhouse:5326560007": {
+    "id": 5326560007,
+    "source": "greenhouse",
+    "company": "Zscaler",
+    "title": "Senior Manager, Sales Engineering - Enterprise, West",
+    "keywordFamily": "Sales Engineer",
+    "absoluteUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5326560007",
+    "firstSeen": "2026-12-16T06:17:59.352Z",
+    "status": "pending",
+    "location": "Remote - California, USA; Remote - Colorado, USA; Remote - Minnesota, USA",
+    "compensationRange": null,
+    "postedAt": "2026-12-15T15:34:22-05:00"
+  },
+  "greenhouse:5327792007": {
+    "id": 5327792007,
+    "source": "greenhouse",
+    "company": "Zscaler",
+    "title": "Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors",
+    "keywordFamily": "Sales Engineer",
+    "absoluteUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5327792007",
+    "firstSeen": "2026-12-16T06:17:59.352Z",
+    "status": "pending",
+    "location": "Remote - USA",
+    "compensationRange": null,
+    "postedAt": "2026-12-15T19:04:21-05:00"
   },
   "greenhouse:5783377004": {
     "id": 5783377004,
@@ -3983,7 +4009,7 @@
     "keywordFamily": "Solutions Architect",
     "absoluteUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8884587002",
     "firstSeen": "2026-10-22T17:49:46.145Z",
-    "status": "pending",
+    "status": "expired",
     "location": "Georgia; Illinois; Massachusetts; New Jersey; New York; North Carolina; Texas; Washington, D.C.",
     "compensationRange": null,
     "postedAt": "2026-10-22T11:28:36-04:00"
