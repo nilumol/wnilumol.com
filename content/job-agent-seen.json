@@ -1620,7 +1620,7 @@
     "keywordFamily": "Sales Engineer",
     "absoluteUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5279588007",
     "firstSeen": "2026-11-10T20:10:30.167Z",
-    "status": "pending",
+    "status": "expired",
     "location": "Remote - USA",
     "compensationRange": null,
     "postedAt": "2026-11-10T10:41:37-05:00"
@@ -1728,6 +1728,32 @@
     "location": "Remote - USA",
     "compensationRange": null,
     "postedAt": "2026-12-08T21:51:45-05:00"
+  },
+  "greenhouse:5324888007": {
+    "id": 5324888007,
+    "source": "greenhouse",
+    "company": "Zscaler",
+    "title": "Senior Sales Engineer, Enterprise - Chicago",
+    "keywordFamily": "Sales Engineer",
+    "absoluteUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5324888007",
+    "firstSeen": "2026-12-18T17:57:44.793Z",
+    "status": "pending",
+    "location": "Remote - Illinois, USA",
+    "compensationRange": null,
+    "postedAt": "2026-12-18T11:57:19-05:00"
+  },
+  "greenhouse:5324890007": {
+    "id": 5324890007,
+    "source": "greenhouse",
+    "company": "Zscaler",
+    "title": "Senior Sales Engineer, Enterprise - MI/OH/PA",
+    "keywordFamily": "Sales Engineer",
+    "absoluteUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5324890007",
+    "firstSeen": "2026-12-18T17:57:44.793Z",
+    "status": "pending",
+    "location": "Remote - Michigan, USA; Remote - Ohio, USA; Remote - Pennsylvania, USA",
+    "compensationRange": null,
+    "postedAt": "2026-12-18T10:21:33-05:00"
   },
   "greenhouse:5326560007": {
     "id": 5326560007,
@@ -3741,6 +3767,19 @@
     "compensationRange": null,
     "postedAt": "2026-10-06T15:48:26-04:00"
   },
+  "greenhouse:8783416002": {
+    "id": 8783416002,
+    "source": "greenhouse",
+    "company": "Databricks",
+    "title": "Specialist Solutions Architect - Data Engineering & Warehousing",
+    "keywordFamily": "Solutions Architect",
+    "absoluteUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8783416002",
+    "firstSeen": "2026-12-18T17:57:44.794Z",
+    "status": "pending",
+    "location": "United States",
+    "compensationRange": null,
+    "postedAt": "2026-12-18T11:30:20-05:00"
+  },
   "greenhouse:8788266002": {
     "id": 8788266002,
     "source": "greenhouse",
@@ -4815,7 +4854,7 @@
     "keywordFamily": "Solutions Architect",
     "absoluteUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8976711002",
     "firstSeen": "2026-12-16T21:29:38.616Z",
-    "status": "pending",
+    "status": "expired",
     "location": "Remote, United States",
     "compensationRange": null,
     "postedAt": "2026-12-15T17:39:37-05:00"
@@ -4871,6 +4910,19 @@
     "location": "Remote, United States",
     "compensationRange": null,
     "postedAt": "2026-12-17T12:27:38-05:00"
+  },
+  "greenhouse:8992199002": {
+    "id": 8992199002,
+    "source": "greenhouse",
+    "company": "Databricks",
+    "title": "Solutions Architect - Financial Services (Insurance)",
+    "keywordFamily": "Solutions Architect",
+    "absoluteUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8992199002",
+    "firstSeen": "2026-12-18T17:57:44.794Z",
+    "status": "pending",
+    "location": "Boston, Massachusetts; Chicago, Illinois; New Jersey; New York; Washington, D.C.",
+    "compensationRange": null,
+    "postedAt": "2026-12-18T11:37:58-05:00"
   },
   "lever:5ff3db43-cc72-40b1-a618-7d90aecfe12c": {
     "id": "5ff3db43-cc72-40b1-a618-7d90aecfe12c",
