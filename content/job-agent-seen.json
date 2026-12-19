@@ -1910,6 +1910,32 @@
     "compensationRange": null,
     "postedAt": "2026-12-09T10:56:51-05:00"
   },
+  "greenhouse:6285944004": {
+    "id": 6285944004,
+    "source": "greenhouse",
+    "company": "Algolia",
+    "title": "Customer Success Manager, West",
+    "keywordFamily": "Customer Success Manager",
+    "absoluteUrl": "https://job-boards.greenhouse.io/algolia/jobs/6285944004",
+    "firstSeen": "2026-12-19T17:26:26.880Z",
+    "status": "pending",
+    "location": "Remote - United States",
+    "compensationRange": null,
+    "postedAt": "2026-12-18T20:22:49-05:00"
+  },
+  "greenhouse:6288672004": {
+    "id": 6288672004,
+    "source": "greenhouse",
+    "company": "Algolia",
+    "title": "Customer Success Manager, East",
+    "keywordFamily": "Customer Success Manager",
+    "absoluteUrl": "https://job-boards.greenhouse.io/algolia/jobs/6288672004",
+    "firstSeen": "2026-12-19T17:26:26.879Z",
+    "status": "pending",
+    "location": "New York, New York",
+    "compensationRange": null,
+    "postedAt": "2026-12-18T20:12:17-05:00"
+  },
   "greenhouse:6328361002": {
     "id": 6328361002,
     "source": "greenhouse",
@@ -3775,7 +3801,7 @@
     "keywordFamily": "Solutions Architect",
     "absoluteUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8783416002",
     "firstSeen": "2026-12-18T17:57:44.794Z",
-    "status": "pending",
+    "status": "expired",
     "location": "United States",
     "compensationRange": null,
     "postedAt": "2026-12-18T11:30:20-05:00"
@@ -4923,6 +4949,45 @@
     "location": "Boston, Massachusetts; Chicago, Illinois; New Jersey; New York; Washington, D.C.",
     "compensationRange": null,
     "postedAt": "2026-12-18T11:37:58-05:00"
+  },
+  "greenhouse:8993718002": {
+    "id": 8993718002,
+    "source": "greenhouse",
+    "company": "Brex",
+    "title": "Enterprise Customer Success Manager ",
+    "keywordFamily": "Customer Success Manager",
+    "absoluteUrl": "https://www.brex.com/careers/8993718002?gh_jid=8993718002",
+    "firstSeen": "2026-12-19T17:26:26.880Z",
+    "status": "pending",
+    "location": "San Francisco, California, United States",
+    "compensationRange": null,
+    "postedAt": "2026-12-18T16:37:31-05:00"
+  },
+  "greenhouse:8993763002": {
+    "id": 8993763002,
+    "source": "greenhouse",
+    "company": "Brex",
+    "title": "Enterprise Customer Success Manager ",
+    "keywordFamily": "Customer Success Manager",
+    "absoluteUrl": "https://www.brex.com/careers/8993763002?gh_jid=8993763002",
+    "firstSeen": "2026-12-19T17:26:26.880Z",
+    "status": "pending",
+    "location": "New York, New York, United States",
+    "compensationRange": null,
+    "postedAt": "2026-12-18T16:37:33-05:00"
+  },
+  "greenhouse:8993783002": {
+    "id": 8993783002,
+    "source": "greenhouse",
+    "company": "Brex",
+    "title": "Enterprise Customer Success Manager ",
+    "keywordFamily": "Customer Success Manager",
+    "absoluteUrl": "https://www.brex.com/careers/8993783002?gh_jid=8993783002",
+    "firstSeen": "2026-12-19T17:26:26.880Z",
+    "status": "pending",
+    "location": "Seattle, Washington, United States",
+    "compensationRange": null,
+    "postedAt": "2026-12-18T16:37:34-05:00"
   },
   "lever:5ff3db43-cc72-40b1-a618-7d90aecfe12c": {
     "id": "5ff3db43-cc72-40b1-a618-7d90aecfe12c",
