@@ -1646,7 +1646,7 @@
     "keywordFamily": "Sales Engineer",
     "absoluteUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5284060007",
     "firstSeen": "2026-11-10T20:10:30.167Z",
-    "status": "pending",
+    "status": "expired",
     "location": "Remote - Hong Kong",
     "compensationRange": null,
     "postedAt": "2026-11-09T22:44:33-05:00"
@@ -2719,7 +2719,7 @@
     "keywordFamily": "Solutions Architect",
     "absoluteUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569633002",
     "firstSeen": "2026-08-18T07:43:00.857Z",
-    "status": "scored",
+    "status": "expired",
     "fitScore": 5,
     "fitRationale": "Role family fits well - customer-facing pre-sales solutions architecture with POCs, demos, reference architectures, and partnering with sales, which mirrors his Benchling SC work, and the 4+ years pre-sales requirement matches his tenure. However, the technical bar is materially deeper than his background: designing distributed data systems, Spark/Hadoop/Kafka, Delta Lake/MLflow, and cloud data architecture, where he has SQL/Python/Tableau/GCP familiarity but no data engineering or ML platform depth. It's a horizontal Data+AI platform with no life sciences/regulated-industry angle in the posting, so his biopharma and 21 CFR Part 11 expertise carries little weight unless he lands on an HLS-aligned segment team.",
     "location": "Colorado; Denver, Colorado; Remote - Colorado",
@@ -4321,7 +4321,7 @@
     "keywordFamily": "Solutions Architect",
     "absoluteUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8900134002",
     "firstSeen": "2026-10-19T18:57:15.724Z",
-    "status": "pending",
+    "status": "expired",
     "location": "Denver, Colorado",
     "compensationRange": null,
     "postedAt": "2026-10-19T12:19:32-04:00"
@@ -4581,7 +4581,7 @@
     "keywordFamily": "Solutions Architect",
     "absoluteUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948988002",
     "firstSeen": "2026-11-18T21:04:26.754Z",
-    "status": "pending",
+    "status": "expired",
     "location": "Massachusetts; New Jersey; New York; North Carolina; Pennsylvania",
     "compensationRange": null,
     "postedAt": "2026-11-18T11:41:42-05:00"
