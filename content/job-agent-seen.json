@@ -3320,7 +3320,7 @@
     "keywordFamily": "Solutions Architect",
     "absoluteUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8717334002",
     "firstSeen": "2026-12-11T06:20:40.862Z",
-    "status": "pending",
+    "status": "expired",
     "location": "Northeast - United States",
     "compensationRange": null,
     "postedAt": "2026-12-10T13:31:06-05:00"
@@ -4989,6 +4989,19 @@
     "compensationRange": null,
     "postedAt": "2026-12-18T16:37:34-05:00"
   },
+  "lever:1bf64173-4961-4ab9-a422-c6f14f9bddac": {
+    "id": "1bf64173-4961-4ab9-a422-c6f14f9bddac",
+    "source": "lever",
+    "company": "Veeva",
+    "title": "Product Solutions Architect - Events Management",
+    "keywordFamily": "Solutions Architect",
+    "absoluteUrl": "https://jobs.lever.co/veeva/1bf64173-4961-4ab9-a422-c6f14f9bddac",
+    "firstSeen": "2026-12-22T19:47:17.379Z",
+    "status": "pending",
+    "location": "New York - New York City",
+    "compensationRange": null,
+    "postedAt": "2026-12-18T23:02:39.524Z"
+  },
   "lever:5ff3db43-cc72-40b1-a618-7d90aecfe12c": {
     "id": "5ff3db43-cc72-40b1-a618-7d90aecfe12c",
     "source": "lever",
@@ -5016,6 +5029,19 @@
     "location": "Massachusetts - Boston",
     "compensationRange": null,
     "postedAt": "2026-07-16T20:09:05.823Z"
+  },
+  "lever:6e71a019-b214-4b74-abe4-2774300a674d": {
+    "id": "6e71a019-b214-4b74-abe4-2774300a674d",
+    "source": "lever",
+    "company": "Veeva",
+    "title": "Product Solutions Architect - Events Management",
+    "keywordFamily": "Solutions Architect",
+    "absoluteUrl": "https://jobs.lever.co/veeva/6e71a019-b214-4b74-abe4-2774300a674d",
+    "firstSeen": "2026-12-22T19:47:17.379Z",
+    "status": "pending",
+    "location": "Massachusetts - Boston",
+    "compensationRange": null,
+    "postedAt": "2026-12-18T23:01:17.082Z"
   },
   "lever:6e838fc4-565a-45cc-b00c-bf6c8668035e": {
     "id": "6e838fc4-565a-45cc-b00c-bf6c8668035e",
@@ -5178,6 +5204,19 @@
     "postedAt": "2026-07-08T21:43:32.804Z",
     "fitScore": 7,
     "fitRationale": "Principal Client Services role for Veeva's Ostro brand-engagement platform serving life-sciences/pharma clients - strong domain fit and appropriate senior title, though it's an account-ownership/ROI role rather than the technical demo-driven work that's his strongest track record."
+  },
+  "lever:a7085c38-f206-4380-b68c-e91783f0c0cb": {
+    "id": "a7085c38-f206-4380-b68c-e91783f0c0cb",
+    "source": "lever",
+    "company": "Veeva",
+    "title": "Product Solutions Architect - Events Management",
+    "keywordFamily": "Solutions Architect",
+    "absoluteUrl": "https://jobs.lever.co/veeva/a7085c38-f206-4380-b68c-e91783f0c0cb",
+    "firstSeen": "2026-12-22T19:47:17.379Z",
+    "status": "pending",
+    "location": "California - Pleasanton",
+    "compensationRange": null,
+    "postedAt": "2026-12-18T23:02:00.314Z"
   },
   "lever:bf77c839-0073-4fe8-957b-1572f746a6ab": {
     "id": "bf77c839-0073-4fe8-957b-1572f746a6ab",
