@@ -5015,6 +5015,45 @@
     "compensationRange": null,
     "postedAt": "2026-12-22T17:07:02-05:00"
   },
+  "greenhouse:8995480002": {
+    "id": 8995480002,
+    "source": "greenhouse",
+    "company": "GitLab",
+    "title": "Solutions Architect - Financial Services",
+    "keywordFamily": "Solutions Architect",
+    "absoluteUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8995480002",
+    "firstSeen": "2026-12-24T19:21:24.130Z",
+    "status": "pending",
+    "location": "Remote, United States",
+    "compensationRange": null,
+    "postedAt": "2026-12-24T12:17:07-05:00"
+  },
+  "greenhouse:8997893002": {
+    "id": 8997893002,
+    "source": "greenhouse",
+    "company": "GitLab",
+    "title": "Senior Solutions Architect (West)",
+    "keywordFamily": "Solutions Architect",
+    "absoluteUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8997893002",
+    "firstSeen": "2026-12-24T19:21:24.130Z",
+    "status": "pending",
+    "location": "Remote, United States",
+    "compensationRange": null,
+    "postedAt": "2026-12-24T13:08:09-05:00"
+  },
+  "greenhouse:8997945002": {
+    "id": 8997945002,
+    "source": "greenhouse",
+    "company": "GitLab",
+    "title": "Solutions Architect (SMB)",
+    "keywordFamily": "Solutions Architect",
+    "absoluteUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8997945002",
+    "firstSeen": "2026-12-24T19:21:24.130Z",
+    "status": "pending",
+    "location": "Remote, United States",
+    "compensationRange": null,
+    "postedAt": "2026-12-24T13:29:25-05:00"
+  },
   "lever:1bf64173-4961-4ab9-a422-c6f14f9bddac": {
     "id": "1bf64173-4961-4ab9-a422-c6f14f9bddac",
     "source": "lever",
